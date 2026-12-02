@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Parcel Locker System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Parcel Locker System</h1>
+  <p>JAVA-P072 - Parcel Locker Assignment Engine</p>
+</header>
+
+<div id="message"></div>
+
+<div class="container">
+
+  <div class="row">
+    <div class="box">
+      <h2>Add Locker</h2>
+      <form id="lockerForm">
+        <label>Locker ID</label>
+        <input type="text" name="id" placeholder="e.g. L-107" required>
+        <label>Size</label>
+        <select name="size">
+          <option>Small</option>
+          <option>Medium</option>
+          <option>Large</option>
+        </select>
+        <button type="submit">Add Locker</button>
+      </form>
+    </div>
+
+    <div class="box">
+      <h2>Register Parcel</h2>
+      <form id="parcelForm">
+        <label>Parcel ID</label>
+        <input type="text" name="id" placeholder="e.g. P-504" required>
+        <label>Recipient name</label>
+        <input type="text" name="name" required>
+        <label>Phone number</label>
+        <input type="text" name="phone">
+        <label>Package size</label>
+        <select name="size">
+          <option>Small</option>
+          <option>Medium</option>
+          <option>Large</option>
+        </select>
+        <label>Arrived how many hours ago? (to test overdue)</label>
+        <input type="number" name="hoursAgo" value="0" min="0">
+        <button type="submit">Register Parcel</button>
+      </form>
+    </div>
+
+    <div class="box">
+      <h2>Collect Parcel</h2>
+      <form id="collectForm">
+        <label>Pickup code</label>
+        <input type="text" name="code" placeholder="6 digit code" required>
+        <button type="submit">Collect</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="box">
+    <h2>Lockers</h2>
+    <table id="lockerTable"></table>
+  </div>
+
+  <div class="box">
+    <h2>Parcels</h2>
+    <table id="parcelTable"></table>
+  </div>
+
+  <div class="box">
+    <h2>Reports</h2>
+    <div id="reports"></div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
